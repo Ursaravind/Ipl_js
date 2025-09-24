@@ -6,10 +6,11 @@ A Node.js-based data analysis project for IPL (Indian Premier League) matches. T
 
 ## 📦 Project Structure
 
-src/ ├── data/ # Raw CSV files (matches.csv, deliveries.csv) 
-     ├── output/ # Generated analysis outputs 
-     ├── server/ # Server-side CSVs for frontend/API use 
-     ├── utility/ # Helper functions (loadCsv.js, writeOutput.js)
+src/
+├── data/         # Raw CSV files (matches.csv, deliveries.csv, umpire_count.csv)
+├── output/       # Generated analysis outputs (e.g., strike rates, boundaries)
+├── server/       # Server-side CSVs for frontend/API use
+├── utility/      # Helper functions (loadCsv.js, writeOutput.js)
 
 ## 🚀 Features
 
